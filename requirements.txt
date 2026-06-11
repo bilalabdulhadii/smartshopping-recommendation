@@ -1,0 +1,11 @@
+# Suggested Python 3.10 dependency set for the original reproduction code.
+# These versions are pinned because the upstream scripts use pandas .append()
+# and older scikit-learn parameter values that changed in newer releases.
+pandas==1.5.3
+numpy==1.24.4
+scikit-learn==1.2.2
+matplotlib==3.7.5
+scipy==1.10.1
+xgboost==1.7.6
+catboost==1.2.5
+torch==2.1.2
